@@ -1,0 +1,14 @@
+# Local Rider settings
+**/.idea/
+
+# Local Visual Studio settings
+**/.vs
+
+# Build output directories
+**/bin/
+**/obj/
+
+# User-specific project files
+*.suo
+*.user
+/.vscode
